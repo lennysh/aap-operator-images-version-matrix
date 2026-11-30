@@ -195,6 +195,13 @@ sha256:034554e4e112a6754c1b9be3e0661d42231751da43fb8173a82e953de3d01057:
   build_date: '2026-08-18T09:10:00Z'
   component: postgresql-15-container
   vcs_ref: 3477020c1ad0aaa221b89991bb69982bf4f288d8
+sha256:036b574e8ab59c6e95049345c2beaeddfbffd1f04b0c8b26b260f7cef950f362:
+  image: registry.redhat.io/ansible-automation-platform-25/ee-minimal-rhel8@sha256:036b574e8ab59c6e95049345c2beaeddfbffd1f04b0c8b26b260f7cef950f362
+  version: 2.0.0
+  release: '1794244899'
+  build_date: '2026-11-11T18:34:50Z'
+  component: ee-minimal-container
+  vcs_ref: 794903c68aa060770eb2294d26926c1f5b3e3dd0
 sha256:037d899f2c908471c4aa42ad1d50df696e423c7df3e1a5811dfbc7dcf09e2495:
   image: registry.redhat.io/ansible-automation-platform-25/eda-controller-ui-rhel8@sha256:037d899f2c908471c4aa42ad1d50df696e423c7df3e1a5811dfbc7dcf09e2495
   version: 1.1.22
@@ -335,6 +342,13 @@ sha256:052532c7a6f3c284dd59c7103353b670e1f7a5748b63a75f4d3f7c21192cea1c:
   build_date: '2026-07-14T13:27:43Z'
   component: ee-minimal-container
   vcs_ref: 8bb9d836203603ca84d0277f9e5fb27b781a837d
+sha256:0547ec0c05dc5ca6402b3bff2328ee769ae4dcd4a4052c0d7ffb45912c0bff30:
+  image: registry.redhat.io/ansible-automation-platform-25/hub-rhel8@sha256:0547ec0c05dc5ca6402b3bff2328ee769ae4dcd4a4052c0d7ffb45912c0bff30
+  version: 4.10.19
+  release: '1794244899'
+  build_date: '2026-11-10T02:19:56Z'
+  component: automation-hub-container
+  vcs_ref: 2ffeee94e27e1336c7710709b6938995ef72016e
 sha256:0576206b44a5cb073b6364f7af104a4a17994f9bb8c7a948da9588d6b4bbf1e8:
   image: registry.redhat.io/rhel8/postgresql-15@sha256:0576206b44a5cb073b6364f7af104a4a17994f9bb8c7a948da9588d6b4bbf1e8
   version: '1'
@@ -3527,6 +3541,13 @@ sha256:379ecd40280570da753d1176319602e3f795ea8a15220796336bb5f034a0a23b:
   build_date: '2025-12-02T17:02:54Z'
   component: automation-controller-operator-container
   vcs_ref: 7cb46a15dcfba5da0f91d18c8431a28dd1640e3b
+sha256:37ad318c945d85feb29c1f0860ea26ac337acfbdf5ea622883556faa6562a766:
+  image: registry.redhat.io/ansible-automation-platform-25/hub-rhel9-operator@sha256:37ad318c945d85feb29c1f0860ea26ac337acfbdf5ea622883556faa6562a766
+  version: '2.5'
+  release: 202611030126.p2.gbc7aeec.assembly.stream.el9
+  build_date: '2026-11-08T08:21:50Z'
+  component: automation-hub-operator-container
+  vcs_ref: 06819f4d6e801861c0be989870d9405bcd87bf22
 sha256:37d1c590184c17e219836dd6fb4286a0096b9b1c1b8b1e627bb84e923c612f31:
   image: registry.redhat.io/ansible-automation-platform-27/eda-controller-rhel9@sha256:37d1c590184c17e219836dd6fb4286a0096b9b1c1b8b1e627bb84e923c612f31
   version: 1.3.13
@@ -4346,6 +4367,13 @@ sha256:4376772926eca7ada4aa939c8810aa437ad4af7cc345aa4cf6f738c65194b782:
   build_date: '2026-05-17T08:20:59Z'
   component: automation-gateway-operator-container
   vcs_ref: 3989921746976ada927d61a31126f9a20129adb5
+sha256:43769d3c761d9b9cdaa668e31dabf42aecdf291a711a24fb01fb1f39a9592eb8:
+  image: registry.redhat.io/ansible-automation-platform/platform-operator-bundle@sha256:43769d3c761d9b9cdaa668e31dabf42aecdf291a711a24fb01fb1f39a9592eb8
+  version: '2.5'
+  release: '2.5'
+  build_date: '2026-11-24T11:55:50Z'
+  component: ansible-automation-platform-operator-bundle-container
+  vcs_ref: c71a15797437249e0d5c95744c0cfb998a94050e
 sha256:4378b9c5bf85b7b06798ebd934bc6ccd5c390b10f43f20a54ced9720b73cc9e1:
   image: registry.redhat.io/ansible-automation-platform-24/controller-rhel8-operator@sha256:4378b9c5bf85b7b06798ebd934bc6ccd5c390b10f43f20a54ced9720b73cc9e1
   version: '2.4'
@@ -4416,6 +4444,13 @@ sha256:444200241cb9186cd97d564d7acf077d83fc997a8ee5ee7fdae41b604895085c:
   build_date: '2024-01-03T09:19:50'
   component: redis-6-container
   vcs_ref: 08f322c36a64c2c8ca2d94f904eb6590fea87af3
+sha256:44900cb5de1e142519e87292e46a6fa84f5645f2de3319a34b60f9fa2e5f004a:
+  image: registry.redhat.io/ansible-automation-platform-25/controller-rhel8@sha256:44900cb5de1e142519e87292e46a6fa84f5645f2de3319a34b60f9fa2e5f004a
+  version: 4.6.36
+  release: '1794244899'
+  build_date: '2026-11-11T17:07:08Z'
+  component: automation-controller-container
+  vcs_ref: 09f7c69bb30323583c463e7c7e3c871b7f15b179
 sha256:44c2923b34c43dd9168c68aecc73bf061d4ad15ec8b45efa7b98d61f1e418cc5:
   image: registry.redhat.io/ansible-automation-platform-25/lightspeed-rhel8@sha256:44c2923b34c43dd9168c68aecc73bf061d4ad15ec8b45efa7b98d61f1e418cc5
   version: 2.5.241009
@@ -4766,6 +4801,13 @@ sha256:49070f74d98752cb2a418d8b0720dbdcf11a65a3939e5d26664d146584715a0c:
   build_date: '2026-11-11T06:54:33Z'
   component: automation-controller-container
   vcs_ref: c7eba20de5da9d23d50cf14c73b46634b2d29ae6
+sha256:491891f9f1d08d1b9e9d015dfb169c3bd21dd039813dc34304757c5174a63bdf:
+  image: registry.redhat.io/ansible-automation-platform-25/gateway-rhel9-operator@sha256:491891f9f1d08d1b9e9d015dfb169c3bd21dd039813dc34304757c5174a63bdf
+  version: '2.5'
+  release: 202611030126.p2.gbc7aeec.assembly.stream.el9
+  build_date: '2026-11-08T08:28:53Z'
+  component: automation-gateway-operator-container
+  vcs_ref: 04367f617952e45ab4d04ab5634c0eade6261a8c
 sha256:4983a681fc9861b61ad89fd8d5929c2955cd12d89b7c6b8a577cad0dead4ce18:
   image: registry.redhat.io/ansible-automation-platform-27/hub-rhel9@sha256:4983a681fc9861b61ad89fd8d5929c2955cd12d89b7c6b8a577cad0dead4ce18
   version: 4.12.6
@@ -5351,6 +5393,13 @@ sha256:532193c3519a0a84c95445b935a7efd44b8ce6950509c72a9a4b5374f5c47e2e:
   build_date: '2025-04-02T18:27:08'
   component: automation-controller-container
   vcs_ref: 205043437888a3e39511b672d30b4b1248ed95b6
+sha256:532317db9aa186e946cf148398ad5962eee3118ca40eb13202046a32e6d1c896:
+  image: registry.redhat.io/ansible-automation-platform-25/platform-resource-runner-rhel8@sha256:532317db9aa186e946cf148398ad5962eee3118ca40eb13202046a32e6d1c896
+  version: '2.5'
+  release: '1794244899'
+  build_date: '2026-11-11T18:48:37Z'
+  component: platform-resource-runner-container
+  vcs_ref: 6158a7896773d58c083255a12c57fc2d9f155380
 sha256:5330e8516f252575dd99431ebc582a588db9202b4307917a508ef0e7e6162905:
   image: registry.redhat.io/ansible-automation-platform/platform-operator-bundle@sha256:5330e8516f252575dd99431ebc582a588db9202b4307917a508ef0e7e6162905
   version: '2.4'
@@ -5820,6 +5869,13 @@ sha256:58261824cc280f5966cc3fd2638f4767d14736a2bbc0962c905762580aa29a3d:
   build_date: '2026-08-02T00:11:08Z'
   component: automation-eda-controller-operator-container
   vcs_ref: 07e95619cac4253f154d9d658455b98375e90990
+sha256:582b7a9f6d3975167942ca47e9a829f368b0f89c93a7d91aac1068629f7593d1:
+  image: registry.redhat.io/ansible-automation-platform-25/eda-controller-rhel8@sha256:582b7a9f6d3975167942ca47e9a829f368b0f89c93a7d91aac1068629f7593d1
+  version: 1.1.23
+  release: '1794244899'
+  build_date: '2026-11-10T01:24:42Z'
+  component: automation-eda-controller-container
+  vcs_ref: 6f02afc6acefb19c244f244acca3bc59260eaedf
 sha256:5836f21ef3eb51e3e0ee5d1b218d36756fddddf6e0c41d90017b2766bf483943:
   image: registry.redhat.io/ansible-automation-platform/platform-operator-bundle@sha256:5836f21ef3eb51e3e0ee5d1b218d36756fddddf6e0c41d90017b2766bf483943
   version: '2.5'
@@ -8410,6 +8466,13 @@ sha256:7ce50398cd29df6e07ccd89790a53a711a7e5b484698c48f6581f5d4e9efb05a:
   build_date: '2025-03-17T10:58:37'
   component: kube-rbac-proxy-container
   vcs_ref: 9d9b09c2d44a260ecb8a1b0e4f9edb17dae3aa76
+sha256:7cf5364f0d811259a14b94d9be3b54037e8a8056a73be71f9300fa61c4ded61a:
+  image: registry.redhat.io/ansible-automation-platform-25/eda-controller-rhel9-operator@sha256:7cf5364f0d811259a14b94d9be3b54037e8a8056a73be71f9300fa61c4ded61a
+  version: '2.5'
+  release: 202611030126.p2.gbc7aeec.assembly.stream.el9
+  build_date: '2026-11-08T08:24:35Z'
+  component: automation-eda-controller-operator-container
+  vcs_ref: 7571a13114a280f6bbeaadfbc61171c656878b96
 sha256:7d0c989fc3e1cd08b94fc757d25724b86294d6495c4c4f2fb06bd68e552ccf9b:
   image: registry.redhat.io/ansible-automation-platform-25/platform-resource-runner-rhel8@sha256:7d0c989fc3e1cd08b94fc757d25724b86294d6495c4c4f2fb06bd68e552ccf9b
   version: '2.5'
@@ -8536,6 +8599,13 @@ sha256:7e9de0a50e9a1e95ce4dfc5783f705242946dc31cb83e28c29a4dc2d21caba95:
   build_date: '2023-12-12T00:35:43'
   component: platform-resource-runner-container
   vcs_ref: 1afb402e5f28557b2f282c68b43abe7e41f03bd7
+sha256:7ea1eeed9dcef75847b60ec1164d285f3a4e8ec7454ff6a5330e21ba98705a9b:
+  image: registry.redhat.io/ansible-automation-platform-25/eda-controller-ui-rhel8@sha256:7ea1eeed9dcef75847b60ec1164d285f3a4e8ec7454ff6a5330e21ba98705a9b
+  version: 1.1.23
+  release: '1794313724'
+  build_date: '2026-11-11T01:20:27Z'
+  component: automation-eda-controller-ui-container
+  vcs_ref: 5e0b714c02a1e1d9e55df48cc57ef05e80bd3522
 sha256:7eb6d0762c673205c276318544bd08cbc303599b1c168f194259fd27df7d017d:
   image: registry.redhat.io/ansible-automation-platform-26/platform-resource-runner-rhel9@sha256:7eb6d0762c673205c276318544bd08cbc303599b1c168f194259fd27df7d017d
   version: '2.6'
@@ -9586,6 +9656,13 @@ sha256:8efcf95ba1e32487efa921a07a9d702c8f10c367988ad8b03dfbd9276c44c0cd:
   build_date: '2024-03-28T00:04:31'
   component: platform-resource-operator-container
   vcs_ref: c5990522803cf151fc9e0a90da2b731fd6b8d7fc
+sha256:8f24abd37ac236b08406e153a4f96ffef042435729c8480bd1e9e21b5a0e778d:
+  image: registry.redhat.io/ansible-automation-platform-25/hub-web-rhel8@sha256:8f24abd37ac236b08406e153a4f96ffef042435729c8480bd1e9e21b5a0e778d
+  version: 4.10.19
+  release: '1794313724'
+  build_date: '2026-11-11T00:17:46Z'
+  component: automation-hub-web-container
+  vcs_ref: de58a19bc20c3af5f2540fb61213640d26a6f989
 sha256:8f24e2d549cfd2bcaea9f12cb2a069693d667d9a26959134689af87b2bcde24b:
   image: registry.redhat.io/ansible-automation-platform-24/eda-controller-ui-rhel8@sha256:8f24e2d549cfd2bcaea9f12cb2a069693d667d9a26959134689af87b2bcde24b
   version: 1.0.11
@@ -9789,6 +9866,13 @@ sha256:92029a39476b685dfcdd9cd7933c500fdbf3be00c060b59429d67c9dea8db46f:
   build_date: '2026-09-08T21:00:36Z'
   component: ee-minimal-container
   vcs_ref: 09c43ba00045df89e92a3cc94db6a1f7774fdcf4
+sha256:9237b843ad4ded3023bbb2db10596a5ef78fd40d98fbe2fafaabf069c74a88a9:
+  image: registry.redhat.io/ansible-automation-platform-25/lightspeed-rhel8@sha256:9237b843ad4ded3023bbb2db10596a5ef78fd40d98fbe2fafaabf069c74a88a9
+  version: 2.5.20261009
+  release: '1794244899'
+  build_date: '2026-11-11T19:14:12Z'
+  component: ansible-lightspeed-container
+  vcs_ref: add65dc7601d2dea45a36ae11b0910eb9b3667ca
 sha256:9246d891fcb1570d068a72d4465953ab7d879f80be854066e3b8669a39a0db23:
   image: registry.redhat.io/ansible-automation-platform-25/platform-resource-rhel8-operator@sha256:9246d891fcb1570d068a72d4465953ab7d879f80be854066e3b8669a39a0db23
   version: '2.5'
@@ -9873,6 +9957,13 @@ sha256:94214f3477af7fc4c169569dacb5e7c348f5dd231c7e7aeac5c041e4cd56623c:
   build_date: '2024-06-11T23:09:24'
   component: automation-hub-web-container
   vcs_ref: f1a2001c9750e9d0075efafb8f8a14307f6ec063
+sha256:9437e52c99173e242202313afcd0b48501605261d2a59de6951b4d12201360fd:
+  image: registry.redhat.io/ansible-automation-platform-25/lightspeed-rhel9-operator@sha256:9437e52c99173e242202313afcd0b48501605261d2a59de6951b4d12201360fd
+  version: '2.5'
+  release: 202611030126.p2.gbc7aeec.assembly.stream.el9
+  build_date: '2026-11-08T08:20:31Z'
+  component: ansible-lightspeed-operator-container
+  vcs_ref: 60c2bc4b32ae90d5fda5b47ccad48d754f0501ae
 sha256:944a7adb24e564009fa96d6e78b5892d2dad551e2ce65320fe07fa636e46aca6:
   image: registry.redhat.io/ansible-automation-platform-24/eda-controller-rhel8-operator@sha256:944a7adb24e564009fa96d6e78b5892d2dad551e2ce65320fe07fa636e46aca6
   version: '2.4'
@@ -10874,6 +10965,13 @@ sha256:a47c89f02b39a98290f88204ed3d162845db0a0c464b319c2596cfd1e94b444e:
   build_date: '2024-08-20T18:30:35'
   component: ubi8-minimal-container
   vcs_ref: 4f8da2b64a13f2a264bd802d8909bf803211fb20
+sha256:a49b10799372da4f5d043098121abd5024c701a6e28de7e10fefb712fa1a4278:
+  image: registry.redhat.io/ansible-automation-platform/platform-operator-bundle@sha256:a49b10799372da4f5d043098121abd5024c701a6e28de7e10fefb712fa1a4278
+  version: '2.5'
+  release: '2.5'
+  build_date: '2026-11-24T12:52:17Z'
+  component: ansible-automation-platform-operator-bundle-container
+  vcs_ref: c71a15797437249e0d5c95744c0cfb998a94050e
 sha256:a4b117988e60eaacfc973e9f0bbbe61e4bc1414da63a4b23cd3e21b6061f54ba:
   image: registry.redhat.io/ansible-automation-platform-25/lightspeed-rhel8@sha256:a4b117988e60eaacfc973e9f0bbbe61e4bc1414da63a4b23cd3e21b6061f54ba
   version: 2.5.241009
@@ -11476,6 +11574,13 @@ sha256:adbd7a13b4bf1349395aef28dd0038f6a0ff009f83683537322918f68ab62a22:
   build_date: '2025-03-20T01:13:04'
   component: automation-controller-operator-container
   vcs_ref: 2db9ad86400c0611caa5556d8a0b246d17ba4d66
+sha256:aded4e91f08d3142589a2b3e468dea446e8c075f8d8be78ccc0a0bbe01ba5cee:
+  image: registry.redhat.io/ansible-automation-platform-25/platform-resource-rhel9-operator@sha256:aded4e91f08d3142589a2b3e468dea446e8c075f8d8be78ccc0a0bbe01ba5cee
+  version: '2.5'
+  release: 202611030126.p2.gbc7aeec.assembly.stream.el9
+  build_date: '2026-11-08T08:34:15Z'
+  component: platform-resource-operator-container
+  vcs_ref: 2a46071271f9ee853631a1a77e0ac301e5649791
 sha256:ae014bc4ebf91adcdb8872bde419f6c06f396c6e15a445d25a54665192f364af:
   image: registry.redhat.io/ansible-automation-platform-25/lightspeed-rhel8@sha256:ae014bc4ebf91adcdb8872bde419f6c06f396c6e15a445d25a54665192f364af
   version: 2.5.250604
@@ -11742,6 +11847,13 @@ sha256:b120e6a5ef376662b4324f0458eae31627087dc91fc613788143bc3954a15318:
   build_date: '2025-09-16T23:33:38'
   component: platform-resource-operator-container
   vcs_ref: 85fb84a67cca246a2c038f6c73dbd0e42f2221d0
+sha256:b128a79825062234ab910134f7bc1e70d068be0bedd8084b5d8af155f6b43750:
+  image: registry.redhat.io/ansible-automation-platform-25/controller-rhel9-operator@sha256:b128a79825062234ab910134f7bc1e70d068be0bedd8084b5d8af155f6b43750
+  version: '2.5'
+  release: 202611030126.p2.gbc7aeec.assembly.stream.el9
+  build_date: '2026-11-08T08:31:38Z'
+  component: automation-controller-operator-container
+  vcs_ref: e1a0edc0e2c8325cb1d7c74f94c59cb61176a52c
 sha256:b12b0509b9ab1fccccb26d653b51b91f6b9e5ca0c47935867ff781ee6a2fe32c:
   image: registry.redhat.io/ansible-automation-platform-25/ee-minimal-rhel8@sha256:b12b0509b9ab1fccccb26d653b51b91f6b9e5ca0c47935867ff781ee6a2fe32c
   version: 1.0.0
@@ -12673,6 +12785,13 @@ sha256:c18114759d44ac8048d1a1199fd4d99262bbb7ba6ee2c5d33522eb2d73e6bbd3:
   build_date: '2026-10-14T09:52:13Z'
   component: automation-gateway-container
   vcs_ref: 74c66606d69372f67ecd36e4c1e7d5d05527f29c
+sha256:c1c534eca6182eac4d22e021eba7af0f72b12162c05e2206f8b02aecfbe014a9:
+  image: registry.redhat.io/ansible-automation-platform-25/gateway-rhel8@sha256:c1c534eca6182eac4d22e021eba7af0f72b12162c05e2206f8b02aecfbe014a9
+  version: 2.5.20260923
+  release: '1794244899'
+  build_date: '2026-11-10T01:20:48Z'
+  component: automation-gateway-container
+  vcs_ref: 7691adaeb3a0a00cdc33a696dd5de25d034a3983
 sha256:c1e70f7f62d0f4b8ad5a5b35be267c4252ead44822267a0e983bc16d9a94de9e:
   image: registry.redhat.io/ansible-automation-platform/platform-operator-bundle@sha256:c1e70f7f62d0f4b8ad5a5b35be267c4252ead44822267a0e983bc16d9a94de9e
   version: '2.6'
@@ -13226,6 +13345,13 @@ sha256:c991d049bc32a7240ce4a6449157c4cc6e6d5ef85bc098508032e97310b0400b:
   build_date: '2025-06-25T16:10:02'
   component: automation-hub-operator-container
   vcs_ref: 5d71e1a26c7cbc438363a73461026b61c6a9cb33
+sha256:c9c0c4b7e6cdd21a6239223ef070599385acd8bb32f6dfc26124d303345685e9:
+  image: registry.redhat.io/ansible-automation-platform-25/ee-supported-rhel8@sha256:c9c0c4b7e6cdd21a6239223ef070599385acd8bb32f6dfc26124d303345685e9
+  version: 2.0.0
+  release: '1795196953'
+  build_date: '2026-11-24T10:03:06Z'
+  component: ee-supported-container
+  vcs_ref: 2e490978c16f0c29c54905db95f6cd03c6e565ab
 sha256:c9d80d4c37492b9d177699b2c0291c02d42f3a08e1aefcd1d33b768842b9b2ba:
   image: registry.redhat.io/ansible-automation-platform-25/hub-web-rhel8@sha256:c9d80d4c37492b9d177699b2c0291c02d42f3a08e1aefcd1d33b768842b9b2ba
   version: 4.10.1
@@ -13786,6 +13912,13 @@ sha256:d27f90a45c4f7315d70cdfc679ee114508c5da5305a018ec97e27a36eb5a5ffb:
   build_date: '2026-10-28T01:24:26Z'
   component: automation-eda-controller-container
   vcs_ref: afe205789f4d9908f25174e4cbaf46aaf7570cde
+sha256:d28244e22fa82ab7608f123aff871715f2baf319b7fa96b6ea8acc9e5ad28342:
+  image: registry.redhat.io/ansible-automation-platform-25/gateway-proxy-rhel8@sha256:d28244e22fa82ab7608f123aff871715f2baf319b7fa96b6ea8acc9e5ad28342
+  version: 2.5.10
+  release: '1794244899'
+  build_date: '2026-11-10T02:45:28Z'
+  component: automation-gateway-proxy-container
+  vcs_ref: 48620a2bd1d26bc170eadd41ecfcff71dafaf29d
 sha256:d2882b70eae70a6e3f5d8f47e40b7c8376a68a123d3db3d791d5fc6de665e51b:
   image: registry.redhat.io/ansible-automation-platform-25/gateway-rhel8-operator@sha256:d2882b70eae70a6e3f5d8f47e40b7c8376a68a123d3db3d791d5fc6de665e51b
   version: '2.5'
