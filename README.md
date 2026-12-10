@@ -22,8 +22,8 @@ The tables below are generated automatically. Click a channel to see every CSV i
 | [stable-2.5-cluster-scoped](./channels/stable-2.5-cluster-scoped/README.md) | 43 | [aap-operator.v2.5.0-0.1796073863](./channels/stable-2.5-cluster-scoped/csvs/aap-operator.v2.5.0-0.1796073863.md) | 2026-11-30 |
 | [stable-2.6](./channels/stable-2.6/README.md) | 27 | [aap-operator.v2.6.0-0.1796204974](./channels/stable-2.6/csvs/aap-operator.v2.6.0-0.1796204974.md) | 2026-12-02 |
 | [stable-2.6-cluster-scoped](./channels/stable-2.6-cluster-scoped/README.md) | 27 | [aap-operator.v2.6.0-0.1796204866](./channels/stable-2.6-cluster-scoped/csvs/aap-operator.v2.6.0-0.1796204866.md) | 2026-12-02 |
-| [stable-2.7](./channels/stable-2.7/README.md) | 18 | [aap-operator.v2.7.0-0.1796209106](./channels/stable-2.7/csvs/aap-operator.v2.7.0-0.1796209106.md) | 2026-12-02 |
-| [stable-2.7-cluster-scoped](./channels/stable-2.7-cluster-scoped/README.md) | 18 | [aap-operator.v2.7.0-0.1796209118](./channels/stable-2.7-cluster-scoped/csvs/aap-operator.v2.7.0-0.1796209118.md) | 2026-12-02 |
+| [stable-2.7](./channels/stable-2.7/README.md) | 19 | [aap-operator.v2.7.0-0.1796272882](./channels/stable-2.7/csvs/aap-operator.v2.7.0-0.1796272882.md) | 2026-12-03 |
+| [stable-2.7-cluster-scoped](./channels/stable-2.7-cluster-scoped/README.md) | 19 | [aap-operator.v2.7.0-0.1796272171](./channels/stable-2.7-cluster-scoped/csvs/aap-operator.v2.7.0-0.1796272171.md) | 2026-12-03 |
 
 [comment]: <> (END Ansible Managed)
 

@@ -1,0 +1,178 @@
+---
+csv_name: aap-operator.v2.7.0-0.1796272171
+package: ansible-automation-platform-operator
+channel: stable-2.7-cluster-scoped
+operator_version: 2.7.0+0.1796272171
+build_date: '2026-12-03'
+replaces: aap-operator.v2.7.0-0.1796209118
+skip_range: '>=2.6.0-0 <2.7.1'
+skips: []
+bundle_image: registry.redhat.io/ansible-automation-platform/platform-operator-bundle@sha256:82108519b254d35b041e629804b9271e9672df2dcf6b5c224a61178a4f355fc7
+ocp_indexes:
+- '4.14'
+- '4.16'
+- '4.18'
+- '4.19'
+- '4.20'
+- '4.21'
+- '4.22'
+- '4.23'
+- '5.0'
+- '5.1'
+images:
+- name: automation-controller-container
+  image: registry.redhat.io/ansible-automation-platform-27/controller-rhel9@sha256:2801e9c08ae1f566c7e79ab53c26e029ec09445c14c436724e942649ce6d41a0
+  repository: registry.redhat.io/ansible-automation-platform-27/controller-rhel9
+  tag: ''
+  digest: sha256:2801e9c08ae1f566c7e79ab53c26e029ec09445c14c436724e942649ce6d41a0
+  source: relatedImages
+- name: automation-controller-operator-container
+  image: registry.redhat.io/ansible-automation-platform-27/controller-rhel9-operator@sha256:4cb30d54768c5daec02bcb3e3b505cabbe87a9b8a50c3f86b41c295d22c6ae6b
+  repository: registry.redhat.io/ansible-automation-platform-27/controller-rhel9-operator
+  tag: ''
+  digest: sha256:4cb30d54768c5daec02bcb3e3b505cabbe87a9b8a50c3f86b41c295d22c6ae6b
+  source: relatedImages
+- name: automation-eda-controller-container
+  image: registry.redhat.io/ansible-automation-platform-27/eda-controller-rhel9@sha256:8c8967468339cac0a33ff7b357c8d63b9aedc6e3514a28794ad3383e15b7a89c
+  repository: registry.redhat.io/ansible-automation-platform-27/eda-controller-rhel9
+  tag: ''
+  digest: sha256:8c8967468339cac0a33ff7b357c8d63b9aedc6e3514a28794ad3383e15b7a89c
+  source: relatedImages
+- name: automation-eda-controller-operator-container
+  image: registry.redhat.io/ansible-automation-platform-27/eda-controller-rhel9-operator@sha256:6854a845b09457d6063c2b79c52e53eb12e3794c350f365a8a786f6159ceaf9e
+  repository: registry.redhat.io/ansible-automation-platform-27/eda-controller-rhel9-operator
+  tag: ''
+  digest: sha256:6854a845b09457d6063c2b79c52e53eb12e3794c350f365a8a786f6159ceaf9e
+  source: relatedImages
+- name: automation-eda-ui-container
+  image: registry.redhat.io/ansible-automation-platform-27/eda-controller-ui-rhel9@sha256:7bc5379eda4ee5e3b8cb703f8fe62db1b86a5592929b6d70a9f709d530d9933e
+  repository: registry.redhat.io/ansible-automation-platform-27/eda-controller-ui-rhel9
+  tag: ''
+  digest: sha256:7bc5379eda4ee5e3b8cb703f8fe62db1b86a5592929b6d70a9f709d530d9933e
+  source: relatedImages
+- name: ee-minimal-rhel9-container
+  image: registry.redhat.io/ansible-automation-platform-27/ee-minimal-rhel9@sha256:973f1a202994670ed90903adf366b3c699c50ddbadb0f4e74f092709b2320e2a
+  repository: registry.redhat.io/ansible-automation-platform-27/ee-minimal-rhel9
+  tag: ''
+  digest: sha256:973f1a202994670ed90903adf366b3c699c50ddbadb0f4e74f092709b2320e2a
+  source: relatedImages
+- name: ee-supported-rhel9-container
+  image: registry.redhat.io/ansible-automation-platform-27/ee-supported-rhel9@sha256:1ce3f0295a29d92b98a27b8744ac3c050263e2ae3053274b84799e72a106608d
+  repository: registry.redhat.io/ansible-automation-platform-27/ee-supported-rhel9
+  tag: ''
+  digest: sha256:1ce3f0295a29d92b98a27b8744ac3c050263e2ae3053274b84799e72a106608d
+  source: relatedImages
+- name: automation-gateway-proxy-container
+  image: registry.redhat.io/ansible-automation-platform-27/gateway-proxy-rhel9@sha256:f4a59135965bef7791ac3e14f31de7f71e7bae231498852108732dfa3ff936f3
+  repository: registry.redhat.io/ansible-automation-platform-27/gateway-proxy-rhel9
+  tag: ''
+  digest: sha256:f4a59135965bef7791ac3e14f31de7f71e7bae231498852108732dfa3ff936f3
+  source: relatedImages
+- name: automation-gateway-container
+  image: registry.redhat.io/ansible-automation-platform-27/gateway-rhel9@sha256:eccd2fe134110720c4be4b39f5ade80b9eb0fde083648664814de56bff89e12e
+  repository: registry.redhat.io/ansible-automation-platform-27/gateway-rhel9
+  tag: ''
+  digest: sha256:eccd2fe134110720c4be4b39f5ade80b9eb0fde083648664814de56bff89e12e
+  source: relatedImages
+- name: automation-gateway-operator-container
+  image: registry.redhat.io/ansible-automation-platform-27/gateway-rhel9-operator@sha256:5eeb0dfb837819de55d9e398e87708bb17c9745ac53b88bbe26b3023f26428f1
+  repository: registry.redhat.io/ansible-automation-platform-27/gateway-rhel9-operator
+  tag: ''
+  digest: sha256:5eeb0dfb837819de55d9e398e87708bb17c9745ac53b88bbe26b3023f26428f1
+  source: relatedImages
+- name: automation-hub-container
+  image: registry.redhat.io/ansible-automation-platform-27/hub-rhel9@sha256:15e362e9940805fd0fb8308d3afc6243700b3a62a3557683aae8dc1aed05926a
+  repository: registry.redhat.io/ansible-automation-platform-27/hub-rhel9
+  tag: ''
+  digest: sha256:15e362e9940805fd0fb8308d3afc6243700b3a62a3557683aae8dc1aed05926a
+  source: relatedImages
+- name: automation-hub-operator-container
+  image: registry.redhat.io/ansible-automation-platform-27/hub-rhel9-operator@sha256:773859d02101d1615b0dbd702bd7fce3cb07ea139bc84b53f7acc4c4df5d5165
+  repository: registry.redhat.io/ansible-automation-platform-27/hub-rhel9-operator
+  tag: ''
+  digest: sha256:773859d02101d1615b0dbd702bd7fce3cb07ea139bc84b53f7acc4c4df5d5165
+  source: relatedImages
+- name: automation-hub-web-container
+  image: registry.redhat.io/ansible-automation-platform-27/hub-web-rhel9@sha256:58d8ae787686449eefa0340bde3b25503100f91bfff3ae97893a2bb1853caaf7
+  repository: registry.redhat.io/ansible-automation-platform-27/hub-web-rhel9
+  tag: ''
+  digest: sha256:58d8ae787686449eefa0340bde3b25503100f91bfff3ae97893a2bb1853caaf7
+  source: relatedImages
+- name: ansible-lightspeed-chatbot-container
+  image: registry.redhat.io/ansible-automation-platform-27/lightspeed-chatbot-rhel9@sha256:85b8f7e3b374557a4ac3fa0d37bbc74d28302f29ca90bfb5334db78a6d61520a
+  repository: registry.redhat.io/ansible-automation-platform-27/lightspeed-chatbot-rhel9
+  tag: ''
+  digest: sha256:85b8f7e3b374557a4ac3fa0d37bbc74d28302f29ca90bfb5334db78a6d61520a
+  source: relatedImages
+- name: ansible-lightspeed-container
+  image: registry.redhat.io/ansible-automation-platform-27/lightspeed-rhel9@sha256:d019f865bc5466be7c560e03318295ef620660efc05bb929dd4f602bc9499e19
+  repository: registry.redhat.io/ansible-automation-platform-27/lightspeed-rhel9
+  tag: ''
+  digest: sha256:d019f865bc5466be7c560e03318295ef620660efc05bb929dd4f602bc9499e19
+  source: relatedImages
+- name: ansible-lightspeed-operator-container
+  image: registry.redhat.io/ansible-automation-platform-27/lightspeed-rhel9-operator@sha256:09a6f0c869d720ffd1a7b1e8d0282e3f79fcb25a53ab9550cbaec10c9c2bf0ad
+  repository: registry.redhat.io/ansible-automation-platform-27/lightspeed-rhel9-operator
+  tag: ''
+  digest: sha256:09a6f0c869d720ffd1a7b1e8d0282e3f79fcb25a53ab9550cbaec10c9c2bf0ad
+  source: relatedImages
+- name: aap-mcp-server-container
+  image: registry.redhat.io/ansible-automation-platform-27/mcp-server-rhel9@sha256:354cc80cf14bbbb447450e1c6823cf914fac46c55f0042e838d03624275583b8
+  repository: registry.redhat.io/ansible-automation-platform-27/mcp-server-rhel9
+  tag: ''
+  digest: sha256:354cc80cf14bbbb447450e1c6823cf914fac46c55f0042e838d03624275583b8
+  source: relatedImages
+- name: ansible-mcp-tools-container
+  image: registry.redhat.io/ansible-automation-platform-27/mcp-tools-rhel9@sha256:11896b5b1e6849e0ac9faf3d45755bcacfac6db466eac56886fd5fd13185c3ec
+  repository: registry.redhat.io/ansible-automation-platform-27/mcp-tools-rhel9
+  tag: ''
+  digest: sha256:11896b5b1e6849e0ac9faf3d45755bcacfac6db466eac56886fd5fd13185c3ec
+  source: relatedImages
+- name: automation-metrics-service-container
+  image: registry.redhat.io/ansible-automation-platform-27/metrics-service-rhel9@sha256:6fff97a91c0efff504ea2a5aeebf48181e5c76b56393c877f1ffd8ba1e7527f3
+  repository: registry.redhat.io/ansible-automation-platform-27/metrics-service-rhel9
+  tag: ''
+  digest: sha256:6fff97a91c0efff504ea2a5aeebf48181e5c76b56393c877f1ffd8ba1e7527f3
+  source: relatedImages
+- name: automation-metrics-operator-container
+  image: registry.redhat.io/ansible-automation-platform-27/metrics-service-rhel9-operator@sha256:79d1ec252f7c5eddf108971a8f36ed90b76cd4c95bf02ae82881ae9d201fb5a1
+  repository: registry.redhat.io/ansible-automation-platform-27/metrics-service-rhel9-operator
+  tag: ''
+  digest: sha256:79d1ec252f7c5eddf108971a8f36ed90b76cd4c95bf02ae82881ae9d201fb5a1
+  source: relatedImages
+- name: platform-resource-operator-container
+  image: registry.redhat.io/ansible-automation-platform-27/platform-resource-rhel9-operator@sha256:6b26c1051065b7b998adf036a9f86c6bb2a05e4eb82640d81500b51de77adb79
+  repository: registry.redhat.io/ansible-automation-platform-27/platform-resource-rhel9-operator
+  tag: ''
+  digest: sha256:6b26c1051065b7b998adf036a9f86c6bb2a05e4eb82640d81500b51de77adb79
+  source: relatedImages
+- name: platform-resource-runner-container
+  image: registry.redhat.io/ansible-automation-platform-27/platform-resource-runner-rhel9@sha256:54ddc59e2497dcbc247b8a0aa1fcb3bdb80a16fce99f98d99f12d46e5f55f668
+  repository: registry.redhat.io/ansible-automation-platform-27/platform-resource-runner-rhel9
+  tag: ''
+  digest: sha256:54ddc59e2497dcbc247b8a0aa1fcb3bdb80a16fce99f98d99f12d46e5f55f668
+  source: relatedImages
+- name: ''
+  image: registry.redhat.io/ansible-automation-platform/platform-operator-bundle@sha256:82108519b254d35b041e629804b9271e9672df2dcf6b5c224a61178a4f355fc7
+  repository: registry.redhat.io/ansible-automation-platform/platform-operator-bundle
+  tag: ''
+  digest: sha256:82108519b254d35b041e629804b9271e9672df2dcf6b5c224a61178a4f355fc7
+  source: relatedImages
+- name: postgresql-15-container
+  image: registry.redhat.io/rhel9/postgresql-15:1@sha256:b58a19dab304e1eff71770947867910221511d0ff147bf5eb3a522c4458e40cd
+  repository: registry.redhat.io/rhel9/postgresql-15
+  tag: '1'
+  digest: sha256:b58a19dab304e1eff71770947867910221511d0ff147bf5eb3a522c4458e40cd
+  source: relatedImages
+- name: redis-6-container
+  image: registry.redhat.io/rhel9/redis-6:1@sha256:c077164ab93dd130bf6ad357c9febdb98859ab79554910c8d597325824d8caf9
+  repository: registry.redhat.io/rhel9/redis-6
+  tag: '1'
+  digest: sha256:c077164ab93dd130bf6ad357c9febdb98859ab79554910c8d597325824d8caf9
+  source: relatedImages
+- name: ubi9-minimal-container
+  image: registry.redhat.io/ubi9-minimal:latest@sha256:8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411
+  repository: registry.redhat.io/ubi9-minimal
+  tag: latest
+  digest: sha256:8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411
+  source: relatedImages
