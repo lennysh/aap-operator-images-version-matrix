@@ -1,5 +1,5 @@
 # Lint the Ansible content and make sure the generated Markdown is up to date.
-# Note: PRs opened by the update workflow with GITHUB_TOKEN don't trigger this
+# Note: commits pushed by the update workflow with GITHUB_TOKEN don't trigger this
 # workflow (GitHub blocks that to prevent loops); it runs for every other PR and push.
 name: CI
 

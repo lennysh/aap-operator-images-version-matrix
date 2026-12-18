@@ -39,14 +39,14 @@ Do **not** edit the generated Markdown files. Run the playbooks instead.
 
 ### GitHub Actions (recommended)
 
-The **Update operator images matrix** workflow runs on a schedule and can also be started manually. It opens a pull request when something changed.
+The **Update operator images matrix** workflow runs on a schedule and can also be started manually. It commits straight to `main` when something changed (use the `commit_changes` input to do a dry run).
 
 1. Add these repository secrets (Settings → Secrets and variables → Actions):
    * `REGISTRY_REDHAT_IO_USERNAME`: Red Hat registry service-account username
    * `REGISTRY_REDHAT_IO_PASSWORD`: Red Hat registry service-account token
-2. Allow Actions to open PRs (Settings → Actions → General → Workflow permissions):
+2. Allow Actions to push commits (Settings → Actions → General → Workflow permissions):
    * Read and write permissions
-   * **Allow GitHub Actions to create and approve pull requests**
+   * `main` must not require pull requests or status checks for the `github-actions[bot]` push
 
 To create a service account, go to [Red Hat Hybrid Cloud Console → Service Accounts](https://console.redhat.com/iam/service-accounts).
 

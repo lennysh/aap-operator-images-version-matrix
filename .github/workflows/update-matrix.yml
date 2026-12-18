@@ -1,4 +1,4 @@
-# Refresh AAP operator channel image data and generated markdown, then open a PR.
+# Refresh AAP operator channel image data and generated markdown, then commit it to main.
 # Runs daily and on demand.
 #
 # Required repo secrets: REGISTRY_REDHAT_IO_USERNAME, REGISTRY_REDHAT_IO_PASSWORD
@@ -12,8 +12,8 @@ on:
         type: string
         required: false
         default: ""
-      open_pull_request:
-        description: Open a pull request with the changes
+      commit_changes:
+        description: Commit and push the changes to main (disable for a dry run)
         type: boolean
         default: true
   schedule:
@@ -21,7 +21,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 concurrency:
   group: update-matrix
@@ -104,59 +103,12 @@ jobs:
             echo "No matrix changes detected."
           fi
 
-          # New CSVs (untracked vars files) and CSVs seen in additional indexes (modified vars files)
-          base="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/blob/chore/update-matrix"
-          new=$(git status --porcelain --untracked-files=all -- 'channels/*/vars/*.yml' \
-            | awk -v base="${base}" '$1 == "??" {
-                split($2, p, "/"); csv = p[4]; sub(/\.yml$/, "", csv)
-                printf "| `%s` | [`%s`](%s/channels/%s/csvs/%s.md) |\n", p[2], csv, base, p[2], csv
-              }' | sort)
-          updated=$(git status --porcelain -- 'channels/*/vars/*.yml' | awk '$1 == "M"' | wc -l)
-          {
-            echo "summary<<EOF_SUMMARY"
-            if [[ -n "${new}" ]]; then
-              echo "### New CSVs"
-              echo
-              echo "| Channel | CSV |"
-              echo "| --- | --- |"
-              echo "${new}"
-            else
-              echo "No new CSVs."
-            fi
-            echo
-            echo "Existing CSVs updated (e.g. seen in another operator index): ${updated}"
-            echo "EOF_SUMMARY"
-          } >> "${GITHUB_OUTPUT}"
-
-      - name: Create pull request
-        id: cpr
-        if: ${{ (github.event_name == 'schedule' || inputs.open_pull_request) && steps.changes.outputs.changed == 'true' }}
-        uses: peter-evans/create-pull-request@v8
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          commit-message: |
-            chore: refresh AAP operator images matrix
-
-            Automated update via Update operator images matrix workflow.
-          title: "chore: refresh AAP operator images matrix"
-          body: |
-            ## Summary
-            Automated refresh of operator channel CSV image data, image labels, and generated markdown.
-
-            | Option | Value |
-            | --- | --- |
-            | Trigger | `${{ github.event_name }}` |
-            | `channels` | `${{ inputs.channels || '(all discovered channels)' }}` |
-
-            ${{ steps.changes.outputs.summary }}
-
-            ## Test plan
-            - [ ] Spot-check new CSVs under `channels/*/vars/`
-            - [ ] Confirm generated `channels/**/README.md` tables look correct
-            - [ ] Merge when ready
-          branch: chore/update-matrix
-          delete-branch: true
-          add-paths: |
-            channels
-            data
-            README.md
+      - name: Commit changes
+        if: ${{ (github.event_name == 'schedule' || inputs.commit_changes) && steps.changes.outputs.changed == 'true' }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add channels data README.md
+          git commit -m "chore: refresh AAP operator images matrix" -m "Automated update via the Update operator images matrix workflow."
+          git push
