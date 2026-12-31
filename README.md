@@ -16,14 +16,14 @@ The tables below are generated automatically. Click a channel to see every CSV i
 
 | Channel (click for details) | CSVs | Latest CSV | Latest Build Date |
 | :-------------------------- | ---: | :--------- | :---------------- |
-| [stable-2.4](./channels/stable-2.4/README.md) | 45 | [aap-operator.v2.4.0-0.1797516120](./channels/stable-2.4/csvs/aap-operator.v2.4.0-0.1797516120.md) | 2026-12-17 |
-| [stable-2.4-cluster-scoped](./channels/stable-2.4-cluster-scoped/README.md) | 45 | [aap-operator.v2.4.0-0.1797522955](./channels/stable-2.4-cluster-scoped/csvs/aap-operator.v2.4.0-0.1797522955.md) | 2026-12-17 |
-| [stable-2.5](./channels/stable-2.5/README.md) | 45 | [aap-operator.v2.5.0-0.1797555191](./channels/stable-2.5/csvs/aap-operator.v2.5.0-0.1797555191.md) | 2026-12-18 |
-| [stable-2.5-cluster-scoped](./channels/stable-2.5-cluster-scoped/README.md) | 45 | [aap-operator.v2.5.0-0.1797553799](./channels/stable-2.5-cluster-scoped/csvs/aap-operator.v2.5.0-0.1797553799.md) | 2026-12-18 |
-| [stable-2.6](./channels/stable-2.6/README.md) | 29 | [aap-operator.v2.6.0-0.1797526312](./channels/stable-2.6/csvs/aap-operator.v2.6.0-0.1797526312.md) | 2026-12-17 |
-| [stable-2.6-cluster-scoped](./channels/stable-2.6-cluster-scoped/README.md) | 29 | [aap-operator.v2.6.0-0.1797526019](./channels/stable-2.6-cluster-scoped/csvs/aap-operator.v2.6.0-0.1797526019.md) | 2026-12-17 |
-| [stable-2.7](./channels/stable-2.7/README.md) | 21 | [aap-operator.v2.7.0-0.1797550173](./channels/stable-2.7/csvs/aap-operator.v2.7.0-0.1797550173.md) | 2026-12-17 |
-| [stable-2.7-cluster-scoped](./channels/stable-2.7-cluster-scoped/README.md) | 21 | [aap-operator.v2.7.0-0.1797549981](./channels/stable-2.7-cluster-scoped/csvs/aap-operator.v2.7.0-0.1797549981.md) | 2026-12-17 |
+| [stable-2.4](./channels/stable-2.4/README.md) | 46 | [aap-operator.v2.4.0-0.1798561995](./channels/stable-2.4/csvs/aap-operator.v2.4.0-0.1798561995.md) | 2026-12-29 |
+| [stable-2.4-cluster-scoped](./channels/stable-2.4-cluster-scoped/README.md) | 46 | [aap-operator.v2.4.0-0.1798567687](./channels/stable-2.4-cluster-scoped/csvs/aap-operator.v2.4.0-0.1798567687.md) | 2026-12-29 |
+| [stable-2.5](./channels/stable-2.5/README.md) | 46 | [aap-operator.v2.5.0-0.1798561019](./channels/stable-2.5/csvs/aap-operator.v2.5.0-0.1798561019.md) | 2026-12-29 |
+| [stable-2.5-cluster-scoped](./channels/stable-2.5-cluster-scoped/README.md) | 46 | [aap-operator.v2.5.0-0.1798561021](./channels/stable-2.5-cluster-scoped/csvs/aap-operator.v2.5.0-0.1798561021.md) | 2026-12-29 |
+| [stable-2.6](./channels/stable-2.6/README.md) | 30 | [aap-operator.v2.6.0-0.1798560639](./channels/stable-2.6/csvs/aap-operator.v2.6.0-0.1798560639.md) | 2026-12-29 |
+| [stable-2.6-cluster-scoped](./channels/stable-2.6-cluster-scoped/README.md) | 30 | [aap-operator.v2.6.0-0.1798560628](./channels/stable-2.6-cluster-scoped/csvs/aap-operator.v2.6.0-0.1798560628.md) | 2026-12-29 |
+| [stable-2.7](./channels/stable-2.7/README.md) | 22 | [aap-operator.v2.7.0-0.1798557977](./channels/stable-2.7/csvs/aap-operator.v2.7.0-0.1798557977.md) | 2026-12-29 |
+| [stable-2.7-cluster-scoped](./channels/stable-2.7-cluster-scoped/README.md) | 22 | [aap-operator.v2.7.0-0.1798557986](./channels/stable-2.7-cluster-scoped/csvs/aap-operator.v2.7.0-0.1798557986.md) | 2026-12-29 |
 
 [comment]: <> (END Ansible Managed)
 
