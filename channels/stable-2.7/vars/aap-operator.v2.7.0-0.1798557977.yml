@@ -9,6 +9,8 @@ skip_range: '>=2.6.0-0 <2.7.1'
 skips: []
 bundle_image: registry.redhat.io/ansible-automation-platform/platform-operator-bundle@sha256:0875d13a3c6f45988de2acf2d5e75b571f04bb27f9c575fa642d2c73dbb5cc91
 ocp_indexes:
+- '4.14'
+- '4.16'
 - '4.18'
 - '4.19'
 - '4.20'

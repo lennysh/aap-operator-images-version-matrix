@@ -11,7 +11,7 @@
 | **Previous CSV** | [`aap-operator.v2.6.0-0.1797526019`](./aap-operator.v2.6.0-0.1797526019.md) |
 | **Skip range** | `>=2.4.0-0.1727259094 <2.6.1` |
 | **Bundle image** | `registry.redhat.io/ansible-automation-platform/platform-operator-bundle@sha256:20aeaad521ff4a7a665bc9de8d961365e05f4e0d30a2c6801737f2ac2fd07355` |
-| **Seen in OCP operator indexes** | 4.18–4.23, 5.0 |
+| **Seen in OCP operator indexes** | 4.14, 4.16, 4.18–4.23, 5.0 |
 
 ## Container images
 
